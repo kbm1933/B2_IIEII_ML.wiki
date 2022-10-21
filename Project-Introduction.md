@@ -1,14 +1,14 @@
 # 🤳 IIEII 사물 인식 프로젝트 #
-## **프로젝트 개요**
+## 📔 **프로젝트 개요**
 - [실전 머신러닝]을 실습 하며 배운 머신러닝 기반으로 사물 분류 웹서비스 개발
 - [프로젝트 소개 상세 노션 페이지](https://onyx-linen-fe0.notion.site/IIEII-84598579ff8e447ba3c44949792673d6)
 
 
-## 결과물
+## :computer: 결과물
 [서비스 시연 영상](https://youtu.be/MCFPAsU_WGo)
 
 
-## 목표
+## :dart: 목표
 - Django와 머신러닝을 활용하여 기한 내에 프로젝트 완성을 목표
 - CNN/YOLO를 이용하여 이미지 탐색(detection)하는 과정 이해
 
